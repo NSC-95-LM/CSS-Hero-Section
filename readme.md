@@ -32,3 +32,8 @@ This task demonstrates:
 ## Author
 
 **Nishesh Chauhan**
+
+## My Sites Deployed
+- Github >> https://nsc-95-lm.github.io/CSS-Hero-Section/
+- Netlify >> https://css-hero-section.netlify.app/
+- Vercel >> https://css-hero-section.vercel.app/
