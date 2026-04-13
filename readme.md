@@ -19,13 +19,13 @@ This task demonstrates:
 ---
 
 ## Project Structure
-NisheshChauhan_Task(5)/
-|
-|--- favicon.ico
-|--- index.html
-|--- readme.md
-|--- style.css
-|--- washing.jpg
+- NisheshChauhan_Task(5)/
+- |
+- |--- favicon.ico
+- |--- index.html
+- |--- readme.md
+- |--- style.css
+- |--- washing.jpg
 
 ---
 
